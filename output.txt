@@ -1,0 +1,22 @@
+
+Competitive benchmark (Nash equilibrium)
+  QuickBite  fee Rs 20  orders   457  revenue Rs    36586  profit Rs    11433
+  FoodDash   fee Rs 20  orders   374  revenue Rs    29954  profit Rs    10484
+
+Cooperative benchmark (highest total profit)
+  QuickBite  fee Rs 40  orders   329  revenue Rs    32893  profit Rs    14802
+  FoodDash   fee Rs 40  orders   269  revenue Rs    26931  profit Rs    12927
+
+Run 1: average fees 39.1 / 38.1, average daily profit 14322 / 12788
+
+Run 2: average fees 30.0 / 24.8, average daily profit 12463 / 12811
+
+Run 3: average fees 39.2 / 29.8, average daily profit 12071 / 15021
+
+Run 4: average fees 29.8 / 30.0, average daily profit 14020 / 12403
+
+Run 5: average fees 29.9 / 30.0, average daily profit 14013 / 12451
+
+Learned result, mean of 5 runs:
+  QuickBite: fee Rs 33.6, profit Rs 13378
+  FoodDash: fee Rs 30.6, profit Rs 13095
